@@ -20,6 +20,10 @@
 // Each form opens on its own. false = students locked out of that form;
 // Teacher Access still works. Set true to open.
 const SHARE_MODE    = !!window.SHARE_MODE;   // set by share.js — a visitor's link, never a student's
+// A refresh opens at the top of the page (Marcos 12/10, a picture of a refreshed cover cut off at the top: "when i refresh,
+// why is it starting there … im referring to the spot on the page"; 12/11 "Yes, all 38"). Chrome otherwise puts a
+// refreshed page back near where it was scrolled.
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 const PRACTICE_OPEN = true;    // Form P — Practice (the number-line steps)
 const REVIEW_OPEN   = true;    // Form A — Review
 const QUIZ_OPEN     = true;    // Form B — Official Quiz
